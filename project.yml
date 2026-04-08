@@ -1,0 +1,27 @@
+name: HYC8Emulator
+
+options:
+  bundleIdPrefix: com.hyc8emulator
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    ENABLE_BITCODE: NO
+    PRODUCT_BUNDLE_IDENTIFIER: com.hyc8emulator.app
+    INFOPLIST_FILE: Resources/Info.plist
+
+targets:
+  HYC8Emulator:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources
+    resources:
+      - path: Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hyc8emulator.app
+        INFOPLIST_FILE: Resources/Info.plist
